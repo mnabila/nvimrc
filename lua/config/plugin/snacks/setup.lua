@@ -1,6 +1,5 @@
 require("snacks").setup({
   -- startup / perf
-  bigfile = { enabled = true },
   quickfile = { enabled = true },
 
   -- editor
@@ -24,12 +23,16 @@ require("snacks").setup({
     -- cheaper scoring on large candidate lists
     matcher = { frecency = false },
 
+    -- disable preview on every picker (previewing files slows it down)
+    layout = { preview = false },
+
     sources = {
-      -- no preview for these only, so explorer layout stays default
+      -- compact select layout for these two
       files = { layout = { preset = "select" } },
       grep = { layout = { preset = "select" } },
 
       explorer = {
+        auto_close = true,
         hidden = false,
         ignored = false,
         git_status = false,

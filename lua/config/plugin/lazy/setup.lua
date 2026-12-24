@@ -44,9 +44,6 @@ local specs = {
   -- hugo
   "config.plugin.hugo.spec",
 
-  -- ai
-  "config.plugin.opencode.spec",
-
   "config.plugin.live_preview.spec",
 
   -- notes
